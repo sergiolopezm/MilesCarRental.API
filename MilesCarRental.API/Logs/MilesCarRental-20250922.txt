@@ -1,0 +1,648 @@
+Fecha: 2025-09-22 12:52:01
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Iniciando Miles Car Rental API
+Detalle: Iniciando Miles Car Rental API
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:01
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 🚀 CacheWarmupJob iniciado
+Detalle: 🚀 CacheWarmupJob iniciado
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:01
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: CacheCleanupJob started
+Detalle: CacheCleanupJob started
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:02
+Usuario: N/A
+IP: ::1
+Tipo: WRN
+Acción: The property 'Id' on entity type 'AuthProvider' is of type 'byte', but is set up to use a SQL Server identity column; this requires that values starting at 255 and counting down will be used for temporary key values. A temporary key value is needed for every entity inserted in a single call to 'SaveChanges'. Care must be taken that these values do not collide with real key values.
+Detalle: The property 'Id' on entity type 'AuthProvider' is of type 'byte', but is set up to use a SQL Server identity column; this requires that values starting at 255 and counting down will be used for temporary key values. A temporary key value is needed for every entity inserted in a single call to 'SaveChanges'. Care must be taken that these values do not collide with real key values.
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:02
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: CacheCleanupJob executed
+Detalle: CacheCleanupJob executed
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:02
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Now listening on: https://localhost:7075
+Detalle: Now listening on: https://localhost:7075
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:02
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Now listening on: http://localhost:5182
+Detalle: Now listening on: http://localhost:5182
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:02
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Application started. Press Ctrl+C to shut down.
+Detalle: Application started. Press Ctrl+C to shut down.
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:02
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Hosting environment: Development
+Detalle: Hosting environment: Development
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:02
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Content root path: C:\Fuentes\MilesCarRental.API\MilesCarRental.API
+Detalle: Content root path: C:\Fuentes\MilesCarRental.API\MilesCarRental.API
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:20
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: → GET /api/Areas/localidades desde ::1
+Detalle: → GET /api/Areas/localidades desde ::1
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:21
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 🔍 Buscando localidades con query: 'null'
+Detalle: 🔍 Buscando localidades con query: 'null'
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:21
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 📊 Encontradas 20 localidades en base de datos
+Detalle: 📊 Encontradas 20 localidades en base de datos
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:21
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: ← ✓ GET /api/Areas/localidades 200 en 607ms
+Detalle: ← ✓ GET /api/Areas/localidades 200 en 607ms
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:31
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: ⚡ Iniciando pre-carga de localidades...
+Detalle: ⚡ Iniciando pre-carga de localidades...
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:31
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 🔍 Buscando localidades con query: 'null'
+Detalle: 🔍 Buscando localidades con query: 'null'
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:31
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 📊 Encontradas 20 localidades en base de datos
+Detalle: 📊 Encontradas 20 localidades en base de datos
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:31
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: ⚡ Iniciando pre-carga de barrios...
+Detalle: ⚡ Iniciando pre-carga de barrios...
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:31
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 🔍 Buscando barrios con query: 'null', localidadId: null
+Detalle: 🔍 Buscando barrios con query: 'null', localidadId: null
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:31
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 📊 Encontrados 200 barrios en base de datos
+Detalle: 📊 Encontrados 200 barrios en base de datos
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:31
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: ✅ CacheWarmupJob ejecutado correctamente
+Detalle: ✅ CacheWarmupJob ejecutado correctamente
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:35
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: → GET /api/Areas/localidades/7/barrios desde ::1
+Detalle: → GET /api/Areas/localidades/7/barrios desde ::1
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:35
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 🏢 Obteniendo todos los barrios de localidad ID: 7
+Detalle: 🏢 Obteniendo todos los barrios de localidad ID: 7
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:35
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 🔍 Buscando barrios con query: 'null', localidadId: 7
+Detalle: 🔍 Buscando barrios con query: 'null', localidadId: 7
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:35
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 📊 Encontrados 63 barrios en base de datos
+Detalle: 📊 Encontrados 63 barrios en base de datos
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:52:35
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: ← ✓ GET /api/Areas/localidades/7/barrios 200 en 112ms
+Detalle: ← ✓ GET /api/Areas/localidades/7/barrios 200 en 112ms
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:53:22
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: → GET /api/VehicleSearch/disponibilidad/7 desde ::1
+Detalle: → GET /api/VehicleSearch/disponibilidad/7 desde ::1
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:53:22
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 🚗 Consulta de disponibilidad en localidad 7: 25 vehículos
+Detalle: 🚗 Consulta de disponibilidad en localidad 7: 25 vehículos
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:53:22
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: ← ✓ GET /api/VehicleSearch/disponibilidad/7 200 en 65ms
+Detalle: ← ✓ GET /api/VehicleSearch/disponibilidad/7 200 en 65ms
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:53:22
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: → GET /api/VehicleSearch/puntos-cercanos/7?barrioId=1302 desde ::1
+Detalle: → GET /api/VehicleSearch/puntos-cercanos/7?barrioId=1302 desde ::1
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:53:22
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 📍 Búsqueda de puntos cercanos en localidad 7, barrio 1302
+Detalle: 📍 Búsqueda de puntos cercanos en localidad 7, barrio 1302
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:53:22
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: ← ✓ GET /api/VehicleSearch/puntos-cercanos/7 200 en 263ms
+Detalle: ← ✓ GET /api/VehicleSearch/puntos-cercanos/7 200 en 263ms
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:55:07
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: → GET /api/Areas/localidades desde ::1
+Detalle: → GET /api/Areas/localidades desde ::1
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:55:07
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 🔍 Buscando localidades con query: 'null'
+Detalle: 🔍 Buscando localidades con query: 'null'
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:55:07
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 📊 Encontradas 20 localidades en base de datos
+Detalle: 📊 Encontradas 20 localidades en base de datos
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 12:55:07
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: ← ✓ GET /api/Areas/localidades 200 en 71ms
+Detalle: ← ✓ GET /api/Areas/localidades 200 en 71ms
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:04:00
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Iniciando Miles Car Rental API
+Detalle: Iniciando Miles Car Rental API
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:04:00
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 🚀 CacheWarmupJob iniciado
+Detalle: 🚀 CacheWarmupJob iniciado
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:04:00
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: CacheCleanupJob started
+Detalle: CacheCleanupJob started
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:04:00
+Usuario: N/A
+IP: ::1
+Tipo: WRN
+Acción: The property 'Id' on entity type 'AuthProvider' is of type 'byte', but is set up to use a SQL Server identity column; this requires that values starting at 255 and counting down will be used for temporary key values. A temporary key value is needed for every entity inserted in a single call to 'SaveChanges'. Care must be taken that these values do not collide with real key values.
+Detalle: The property 'Id' on entity type 'AuthProvider' is of type 'byte', but is set up to use a SQL Server identity column; this requires that values starting at 255 and counting down will be used for temporary key values. A temporary key value is needed for every entity inserted in a single call to 'SaveChanges'. Care must be taken that these values do not collide with real key values.
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:04:01
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: CacheCleanupJob executed
+Detalle: CacheCleanupJob executed
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:04:01
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Now listening on: http://localhost:5182
+Detalle: Now listening on: http://localhost:5182
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:04:01
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Application started. Press Ctrl+C to shut down.
+Detalle: Application started. Press Ctrl+C to shut down.
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:04:01
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Hosting environment: Development
+Detalle: Hosting environment: Development
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:04:01
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Content root path: C:\Fuentes\MilesCarRental.API\MilesCarRental.API
+Detalle: Content root path: C:\Fuentes\MilesCarRental.API\MilesCarRental.API
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:04:14
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Application is shutting down...
+Detalle: Application is shutting down...
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:10:40
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Iniciando Miles Car Rental API
+Detalle: Iniciando Miles Car Rental API
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:10:41
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 🚀 CacheWarmupJob iniciado
+Detalle: 🚀 CacheWarmupJob iniciado
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:10:41
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: CacheCleanupJob started
+Detalle: CacheCleanupJob started
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:10:41
+Usuario: N/A
+IP: ::1
+Tipo: WRN
+Acción: The property 'Id' on entity type 'AuthProvider' is of type 'byte', but is set up to use a SQL Server identity column; this requires that values starting at 255 and counting down will be used for temporary key values. A temporary key value is needed for every entity inserted in a single call to 'SaveChanges'. Care must be taken that these values do not collide with real key values.
+Detalle: The property 'Id' on entity type 'AuthProvider' is of type 'byte', but is set up to use a SQL Server identity column; this requires that values starting at 255 and counting down will be used for temporary key values. A temporary key value is needed for every entity inserted in a single call to 'SaveChanges'. Care must be taken that these values do not collide with real key values.
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:10:42
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: CacheCleanupJob executed
+Detalle: CacheCleanupJob executed
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:10:42
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Now listening on: http://localhost:5182
+Detalle: Now listening on: http://localhost:5182
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:10:42
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Application started. Press Ctrl+C to shut down.
+Detalle: Application started. Press Ctrl+C to shut down.
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:10:42
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Hosting environment: Development
+Detalle: Hosting environment: Development
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:10:42
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Content root path: C:\Fuentes\MilesCarRental.API\MilesCarRental.API
+Detalle: Content root path: C:\Fuentes\MilesCarRental.API\MilesCarRental.API
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:11:04
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Application is shutting down...
+Detalle: Application is shutting down...
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:11:32
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Iniciando Miles Car Rental API
+Detalle: Iniciando Miles Car Rental API
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:11:32
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 🚀 CacheWarmupJob iniciado
+Detalle: 🚀 CacheWarmupJob iniciado
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:11:32
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: CacheCleanupJob started
+Detalle: CacheCleanupJob started
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:11:32
+Usuario: N/A
+IP: ::1
+Tipo: WRN
+Acción: The property 'Id' on entity type 'AuthProvider' is of type 'byte', but is set up to use a SQL Server identity column; this requires that values starting at 255 and counting down will be used for temporary key values. A temporary key value is needed for every entity inserted in a single call to 'SaveChanges'. Care must be taken that these values do not collide with real key values.
+Detalle: The property 'Id' on entity type 'AuthProvider' is of type 'byte', but is set up to use a SQL Server identity column; this requires that values starting at 255 and counting down will be used for temporary key values. A temporary key value is needed for every entity inserted in a single call to 'SaveChanges'. Care must be taken that these values do not collide with real key values.
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:11:33
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: CacheCleanupJob executed
+Detalle: CacheCleanupJob executed
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:11:33
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Now listening on: http://localhost:5182
+Detalle: Now listening on: http://localhost:5182
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:11:33
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Application started. Press Ctrl+C to shut down.
+Detalle: Application started. Press Ctrl+C to shut down.
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:11:33
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Hosting environment: Development
+Detalle: Hosting environment: Development
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:11:33
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: Content root path: C:\Fuentes\MilesCarRental.API\MilesCarRental.API
+Detalle: Content root path: C:\Fuentes\MilesCarRental.API\MilesCarRental.API
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:11:45
+Usuario: N/A
+IP: ::1
+Tipo: WRN
+Acción: Failed to determine the https port for redirect.
+Detalle: Failed to determine the https port for redirect.
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:11:45
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: → GET /api/Areas/localidades desde ::1
+Detalle: → GET /api/Areas/localidades desde ::1
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:11:46
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 🔍 Buscando localidades con query: 'null'
+Detalle: 🔍 Buscando localidades con query: 'null'
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:11:48
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 📊 Encontradas 20 localidades en base de datos
+Detalle: 📊 Encontradas 20 localidades en base de datos
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:11:48
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: ← ✓ GET /api/Areas/localidades 200 en 2948ms
+Detalle: ← ✓ GET /api/Areas/localidades 200 en 2948ms
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:11:49
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: → GET /api/Areas/localidades desde ::1
+Detalle: → GET /api/Areas/localidades desde ::1
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:11:49
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 🔍 Buscando localidades con query: 'null'
+Detalle: 🔍 Buscando localidades con query: 'null'
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:11:49
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 📊 Encontradas 20 localidades en base de datos
+Detalle: 📊 Encontradas 20 localidades en base de datos
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:11:49
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: ← ✓ GET /api/Areas/localidades 200 en 64ms
+Detalle: ← ✓ GET /api/Areas/localidades 200 en 64ms
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:12:02
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: ⚡ Iniciando pre-carga de localidades...
+Detalle: ⚡ Iniciando pre-carga de localidades...
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:12:02
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 🔍 Buscando localidades con query: 'null'
+Detalle: 🔍 Buscando localidades con query: 'null'
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:12:02
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 📊 Encontradas 20 localidades en base de datos
+Detalle: 📊 Encontradas 20 localidades en base de datos
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:12:02
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: ⚡ Iniciando pre-carga de barrios...
+Detalle: ⚡ Iniciando pre-carga de barrios...
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:12:02
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 🔍 Buscando barrios con query: 'null', localidadId: null
+Detalle: 🔍 Buscando barrios con query: 'null', localidadId: null
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:12:02
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: 📊 Encontrados 200 barrios en base de datos
+Detalle: 📊 Encontrados 200 barrios en base de datos
+----------------------------------------------------------------
+
+Fecha: 2025-09-22 13:12:02
+Usuario: N/A
+IP: ::1
+Tipo: INF
+Acción: ✅ CacheWarmupJob ejecutado correctamente
+Detalle: ✅ CacheWarmupJob ejecutado correctamente
+----------------------------------------------------------------
+

@@ -1,0 +1,11 @@
+C:\Fuentes\MilesCarRental.API\MilesCarRental.Util\bin\Debug\net8.0\MilesCarRental.Util.deps.json
+C:\Fuentes\MilesCarRental.API\MilesCarRental.Util\bin\Debug\net8.0\MilesCarRental.Util.dll
+C:\Fuentes\MilesCarRental.API\MilesCarRental.Util\bin\Debug\net8.0\MilesCarRental.Util.pdb
+C:\Fuentes\MilesCarRental.API\MilesCarRental.Util\obj\Debug\net8.0\MilesCarRental.Util.GeneratedMSBuildEditorConfig.editorconfig
+C:\Fuentes\MilesCarRental.API\MilesCarRental.Util\obj\Debug\net8.0\MilesCarRental.Util.AssemblyInfoInputs.cache
+C:\Fuentes\MilesCarRental.API\MilesCarRental.Util\obj\Debug\net8.0\MilesCarRental.Util.AssemblyInfo.cs
+C:\Fuentes\MilesCarRental.API\MilesCarRental.Util\obj\Debug\net8.0\MilesCarRental.Util.csproj.CoreCompileInputs.cache
+C:\Fuentes\MilesCarRental.API\MilesCarRental.Util\obj\Debug\net8.0\MilesCarRental.Util.dll
+C:\Fuentes\MilesCarRental.API\MilesCarRental.Util\obj\Debug\net8.0\refint\MilesCarRental.Util.dll
+C:\Fuentes\MilesCarRental.API\MilesCarRental.Util\obj\Debug\net8.0\MilesCarRental.Util.pdb
+C:\Fuentes\MilesCarRental.API\MilesCarRental.Util\obj\Debug\net8.0\ref\MilesCarRental.Util.dll

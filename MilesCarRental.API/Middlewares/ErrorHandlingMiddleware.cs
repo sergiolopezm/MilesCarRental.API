@@ -1,0 +1,29 @@
+using System.Net;
+using System.Text.Json;
+
+namespace MilesCarRental.API.Middlewares;
+
+public sealed class ErrorHandlingMiddleware
+{
+    private readonly RequestDelegate _next;
+    private readonly ILogger<ErrorHandlingMiddleware> _logger;
+
+    public ErrorHandlingMiddleware(RequestDelegate next, ILogger<ErrorHandlingMiddleware> logger)
+    { _next = next; _logger = logger; }
+
+    public async Task Invoke(HttpContext context)
+    {
+        try
+        {
+            await _next(context);
+        }
+        catch (Exception ex)
+        {
+            _logger.LogError(ex, "Unhandled exception");
+            context.Response.StatusCode = (int)HttpStatusCode.InternalServerError;
+            context.Response.ContentType = "application/json";
+            var payload = JsonSerializer.Serialize(new { error = "Internal Server Error" });
+            await context.Response.WriteAsync(payload);
+        }
+    }
+}
